@@ -5,3 +5,5 @@ Parfu is an open-source utility similar to unix tar, but it's a parallel MPI pro
 This wiki is the documentation for the code.  In addition to how to build it and use parfu, this wiki details the code's history, status, and roadmap.  
 
 If you're using parfu, and there's something you don't understand or something you need to know, and it's not in this wiki somewhere, please file a ticket against parfu and ask.  
+
+Code status as of Jan 31, 2017. 
