@@ -9,3 +9,5 @@ If you're using parfu, and there's something you don't understand or something y
 [Parfu current status and description of interface](Parfu-Current-Status)
 
 [Parfu data storage, blocking, and movement description](Parfu-Data-Blocking)
+
+[What features we'll be adding to Parfu and (possibly) when](Parfu-Feature-Roadmap)
