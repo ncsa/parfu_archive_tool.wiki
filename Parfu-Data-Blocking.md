@@ -15,5 +15,18 @@ Block sizing is most easily seen with a concrete example.  Let's say the minimum
 
 The max block size is usually static and is generally not meant to be adjusted on the command-line.  It will probably be set to be roughly equivalent to a network or parallel file system buffer size.  On Blue Waters, the Lusture package data payload size was believed to be 1MB, so the default max block size for parfu is set to be 1 MB. 
 
-The minimum block size might make a difference on some systems.  The smaller the minimum block size, the less wasted space exists in the archive file per file stored.  On the other hand, the minimum block size also sets how many files one rank of parfu handles if the targetting colletion contains many very small files.  If min block size is smaller, then less space is wasted, but potentially this increases the bottleneck for writing small files to the archive file.  If min block size is larger, then more space is potentially wasted in the archive file, but there will be less data writing bottleneck for very small files.
+The minimum block size might make a difference on some systems.  The smaller the minimum block size, the less wasted space exists in the archive file per file stored.  On the other hand, the minimum block size also sets how many files one rank of parfu handles if the targeted collection contains many very small files.  If min block size is smaller, then less space is wasted, but potentially this increases the bottleneck for writing small files to the archive file.  If min block size is larger, then more space is potentially wasted in the archive file, but there will be less data writing bottleneck for very small files.
 
+The minimum and maximum block sizes determine the arrangement and the spacing of the file data in the archive file. 
+
+## Per-rank data movement 
+
+The data from a single target file is moved by one rank until the size of the file passes a certain threshold.  The amount of data handled by one rank of parfu is called a "file fragment".  The file fragment size is a multiple of the block size.  It's parameterized by an integer B.  A typical file fragment size would be N=40, so the file fragment size is 40MB.  The file fragment size parameter is probably fairly important to parfu's efficiency.  If it's too small, then data transfers between parfu and the disk will be dominated by latency; if it's too big, then network transfers will suffer by being too big and having to be divided into smaller transfers within the network library.  Also, if file fragment size is too large and there are only a few files, then only a few ranks of parfu are moving data and the rest are idle.  
+
+Generally, the file fragment size for a given system should be as small as possible without causing loss of efficiency due to data transfer amortization loss.  
+
+## Adjustable parameters
+
+Early prototype versions of parfu had E (parameter for minimum block size) and B (number of blocks in the maximum file fragment size) adjustable on the command line.  The proof-of-concept v0.4.0-alpha00 version of parfu does NOT have these parameters adjustable.  One of the very next thing we'll work on is to add those flags to the command line for testing.  
+
+(Block size is generally hard-coded in the source.  We don't believe that makes a difference, but we'll make sure it's easy to find in the main header file in the source.)
