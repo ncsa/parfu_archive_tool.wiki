@@ -1,7 +1,6 @@
-As of January 31, 2017, Parfu is in early alpha release.  
+As of early May 2017, we're working on understanding the performance of parfu version 0.4.  We're figuring out how to optimize the parallel file writing code and buffer sizes to get maximum throughput to the archive file (which is important to get good speed with the overall parfu application).  In parallel, we're working on parfu 0.5, which we expect to have tar-compatible archive files.  The current plan is this spring to bring the best of versions 0.4 and 0.5 together into a new early release version that will have the best of both, and then we'll start formally testing that for real release.  
 
-**Parfu release v0.4.0-alpha00** contains a test version of the code that's meant as an initial proof-of-concept testing version for people to try out as we update the code base and add features for testing and then later production use.  The command-line interface should be assumed to be volatile. 
-The executable that this version builds is called parfu_all_test_001 (rather than "parfu").  This rather verbose name will always have the same command-line interface.  This is so there's no chance for someone later to mistake this early test version for the production version of the tool.
+The early test version called parfu_all_test_001 (rather than "parfu") still exists in the main branch, with all the bug fixes from this early spring.  It doesn't have buffering that will make it faster, so the speed is very dependent on the file size distribution that you're storing.  This rather verbose name will always have the same command-line interface.  This is so there's no chance for someone later to mistake this early test version for the production version of the tool.
 
 This version of parfu only archives ONE directory target when creating an archive (although that directory can in turn have arbitrarily many subdirectories and files).  
 
