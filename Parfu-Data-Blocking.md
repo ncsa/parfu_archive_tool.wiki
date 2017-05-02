@@ -1,3 +1,5 @@
+(NOTE as of May 2017: This document describes the parfu data file up through parfu 0.4.  We're now in the process of implementing parfu 0.5, which tweaks this format to make the archives compatible with Unix tar.  We've also recently discovered that how the individual ranks block data from the target files and then copy them into the archive file strongly effects the throughput of parfu writing the archive files to disk.  To take advantage of this knowledge, we will change how data is blocked within the individual nodes, and change the parfu data file on disk, so as of that point this file format will no longer be relevant.)
+
 A parfu container file (by convention it has file extension .pfu) consists of the header (which is the catalog of everything contained in the file including directories, symlinks, and files) followed by the contents of each stored file, in order listed in the catalog.  The header format is human-readable ASCII and is described in another wiki page.
 
 ## Data storage in the container file
