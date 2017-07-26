@@ -15,3 +15,13 @@ The word "Kung-Fu" originally approximately meant in Mandarin "excellence of sel
 
 I picked up a slight variation of this as I was taking two semesters of Mandarin language in the fall of 2015 and spring of 2016.  One of the conversations we memorized had someone taking a guest into their home office, where they notice a small dog under the desk.  The host says the dog's name is "Laifu", which is a common name for a pet dog in China; it means "brings luck".  
 
+### parallel
+They key thing that makes parfu what it is its parallel nature.  Dividing up the reading and the writing is why it works well.  
+
+### par-fu
+So putting all of this together, the name "par-fu" means something like "parallel archive strength" or "the power of parallel archiving, or "parallel-archive-fu".  
+
+### Uniqueness
+In all my google searching, I couldn't really find anything with that name.  Wikipedia, google, and the urban dictionary all came up empty.  Also, domain names were available, so information about the application can be found at parfu.net.  
+
+Finally, as far as I can tell, the three-letter file extension ".pfu" has never been used for anything significant.  So possibly, .pfu files are unique in belonging to this application.
