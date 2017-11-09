@@ -1,4 +1,4 @@
-_A personal note on the origins of the name "parfu" by Craig Steffen, author of parfu through versions 0.4._
+_A personal note on the origins of the name "parfu" by Craig Steffen, author of parfu_
 
 The name "parfu" for this application was the second name we found, both times after extensive searching and googling and checking urban dictionaries to avoid unfortunate synonyms and find things that were fairly unique. 
 
