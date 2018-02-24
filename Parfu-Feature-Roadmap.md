@@ -1,10 +1,10 @@
-## early test version 
-v0.4.0-alpha00    Proof of concept version.  Bare-bones CLI interface.
+## tar-compatible alpha
+0.5.1-alpha00  Only has "create" mode; does not extract
 
 ## Short-term roadmap
-Fall of 2017: We've rolled together 0.4.0 and 0.5.0 into 0.5.1 (which is tar-compatible).  We're tracking down an bug in this version before we roll that into the main branch of the repo.  
+Currently correctness and performance testing; this will probably continue through the end of March 2018. 
 
-Once we roll out the test version that works, then we'll do the work to set up the fancy tar-like command-line interface.  
+Once that's complete, then we will make it a bit more fully-featured ahead of general roll-out.  Hopefully by summer 2018, parfu 0.5.1-beta will be available, with creation, extraction, table-of-contents.  We'll make it able to retrieve just parts of the archive.  
 
-Far future: 
-* explore the idea of compressing.  This will cause all kinds of fits with tar-compatibility, and will definitely impact performance, but every time we present someone asks us about this.  
+## Far future: 
+Explore the idea of compressing.  This will cause all kinds of fits with tar-compatibility, and will definitely impact performance, but every time we present someone asks us about this.  
