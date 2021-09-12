@@ -1,8 +1,4 @@
-As of early May 2017, we're working on understanding the performance of parfu version 0.4.  We're figuring out how to optimize the parallel file writing code and buffer sizes to get maximum throughput to the archive file (which is important to get good speed with the overall parfu application).  In parallel, we're working on parfu 0.5, which we expect to have tar-compatible archive files.  The current status (as of fall of 2017) is we're merging 0.4 and 0.5 together into version 0.5.1.  That version is in a development branch, because we're tracking down an edge case bug.  It will be released into the main trunk once we have a clean test version.
-
-The end of the master branch is the currently-being-tested 0.5.1 alpha version.  It only has "create", it does not yet extract archives.  We're doing performance and correctness testing before we add more features.  
-
-Version 0.5.1 of parfu only archives ONE directory target when creating an archive (although that directory can in turn have arbitrarily many subdirectories and files).  
+THe test version in the root of the main repository is 0.5.1.  This version of parfu only archives ONE directory target when creating an archive (although that directory can in turn have arbitrarily many subdirectories and files).  
 
 This version of parfu has a completely bare-bones command-line interface.  Exactly 3 arguments.  The first is either "C" or "X" (for "create" or "extract", to (C) create an archive file from a directory tree.  The second argument is the name (and path to) the archive file. The third argument is the name of the directory to put into the archive (for create) or else the place to extract the contents of the archive (for extract).  
 
@@ -28,3 +24,5 @@ Here is how parfu treats various types of files:
 * symbolic links are archived as symbolic links and restored as such as well.  There is currently no option to follow symlinks (but there will be in future versions). 
 
 We know of no fundamental limitations of parfu.  Parfu has been run up to a few thousand ranks with no noticable problems.  Parfu has archived and extracted directories of at least 1.5 million files, and directories totalling at least a couple of Tera-bytes.  
+
+As of September 2021, parfu is being re-written in C++.  It contains language features that are present in C++17, so it's not likely to work with code standards before that.  
